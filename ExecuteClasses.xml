@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name = "Google Tests">
+    <test name = "Execute Single Class / Multiple Classes">
+        <classes>
+            <class name = "TestNgDemos.GoogleAssignment">
+            </class>
+            <class name = "TestNgDemos.DataProvierDemo"/>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name = "Shopping Tests">
+    <test name = "Shopping Apps Test">
+        <classes>
+            <class name = "TestNgDemos.TestOnlineShoppingApps">
+            </class>
+        </classes>
+    </test>
+</suite>

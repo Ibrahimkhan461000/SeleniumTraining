@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name = "Parallel Execution Demo" parallel = "methods" thread-count = "3">
+    <test name = "Testing Online Shopping Applications">
+        <classes>
+            <class name = "TestNgDemos.TestOnlineShoppingApps">
+            </class>
+        </classes>
+    </test>
+</suite>

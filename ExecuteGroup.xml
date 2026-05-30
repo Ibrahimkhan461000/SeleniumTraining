@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name = "Google Tests">
+    <test name = "Execute Group">
+        <groups>
+            <run>
+                <include name = "TopLinks"/>
+            </run>
+        </groups>
+        <classes>
+            <class name = "TestNgDemos.GoogleAssignment">
+
+            </class>
+        </classes>
+    </test>
+</suite>
